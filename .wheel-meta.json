@@ -1,0 +1,18 @@
+{
+  "wheel_id": 112,
+  "structure": "umbrella",
+  "slug": "retainingwalltoowoomba-102",
+  "project": "retaining-wall-cost-toowoomba-costs-r-102",
+  "parent_t1_ref": "retainingwalltoowoomba-003",
+  "node_role": "feeder",
+  "money_target": "retainingwalltoowoomba.com.au",
+  "primary_kw": "retaining wall cost toowoomba costs",
+  "intended_url": "https://retaining-wall-cost-toowoomba-costs-r-102.s3.ap-southeast-2.amazonaws.com/index.html",
+  "links": [
+    {
+      "target_url": "https://retaining-wall-cost-toowoomba-r-152.vercel.app/",
+      "anchor": "retaining wall cost toowoomba",
+      "rel": "follow"
+    }
+  ]
+}
